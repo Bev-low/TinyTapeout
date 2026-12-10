@@ -2,7 +2,6 @@
 // Standard residues: zeta[k] = 17^bitreverse7(k) mod 3329.
 // Combinational constant ROM, no initial block or runtime memory loading.
 module twiddle_rom(input wire [6:0] k, output reg [11:0] zeta);
-    
     always @* begin
         case (k)
             7'd0: zeta = 12'd1;
@@ -137,3 +136,4 @@ module twiddle_rom(input wire [6:0] k, output reg [11:0] zeta);
         endcase
     end
 endmodule
+`default_nettype wire
